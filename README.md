@@ -10,7 +10,7 @@ I use AI-assisted development to turn real, everyday problems into working tools
 
 ### Projects
 
-- **JobDone** - a job application tracker that treats applications like sales leads in a Kanban pipeline. *Built with Codex and Supabase.*
+- **[JobDone](https://github.com/weronikaszulim/JobDone)** - a job application tracker that treats applications like sales leads in a Kanban pipeline. *Built with Codex and Supabase.*
 - **Pricing Calculator** - a freelance tool for a distribution company that imports price lists, pulls exchange rates and applies custom pricing rules. Used daily by the team. *Client project, code private; demo on my portfolio.*
 - **Splot** - a platform concept matching students with short shifts at restaurants. *Project in development, code private; demo on my portfolio.*
 - **[Portfolio](https://v-wero-v8q42.lovable.app/)** - my personal website, built with Lovable.
